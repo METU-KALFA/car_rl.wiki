@@ -3,8 +3,8 @@
 
 ## Team
 ### Supervisors
-- [Prof. Dr. Erol Sahin](https://kovan.ceng.metu.edu.tr/~erol/) (computer engineering)
-- [Prof. Dr. Bugra Koku](https://me.metu.edu.tr/kisi/bugra-koku) (mechanical engineering)
+- [Prof. Dr. Erol Sahin](https://kovan.ceng.metu.edu.tr/~erol/) (computer engineering, Professor)
+- [Prof. Dr. Bugra Koku](https://me.metu.edu.tr/kisi/bugra-koku) (mechanical engineering, Professor)
 
 ### Students
 - [Burak Bolat](https://github.com/burakbolat/) (computer engineering, M.Sc.)
