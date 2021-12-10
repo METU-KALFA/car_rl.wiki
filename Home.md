@@ -1,18 +1,21 @@
-## Project Aim
- Project focused on Autonomous Driving in Robotics, implementing a full-stack self-driving car behavior for rough terrains via using Deep
-Reinforcement Learning (deep RL) and state-of-the-art versions of some navigation applications such as ROS2 and NAV2, on a self-made integrated card combining a Nvidia Jetson NX XAVIER and several crucial censors like LIDAR and Depth Camera.
+## Project Goal and Objectives
+ The project focused on Autonomous Driving in Robotics, implementing a full-stack self-driving car behavior for rough terrains via using Deep Reinforcement Learning (deep RL) and state-of-the-art versions of some navigation applications such as ROS2 and NAV2, on a self-made integrated card combining an Nvidia Jetson NX XAVIER and several crucial sensors like LIDAR and Depth Camera.
 
 ## Team
-`Supervised under Prof. Dr. Erol Sahin and Prof. Dr. Bugra Koku`
-> Burak Bolat 
-***
->Adnan Harun Doğan 
-***
-> Türker Kerim Akpınar 
+### Supervisors
+- [Prof. Dr. Erol Sahin](https://kovan.ceng.metu.edu.tr/~erol/) (computer engineering)
+- [Prof. Dr. Bugra Koku](https://me.metu.edu.tr/kisi/bugra-koku) (mechanical engineering)
 
-##  Progress
-*  Established a ROS 2 bridge to LG SVL simulation
+### Students
+- [Burak Bolat](https://github.com/burakbolat/) (computer engineering, M.Sc.)
+- [Adnan Harun DOGAN](https://github.com/adnanhd/) (computer engineering, B.Sc.)
+- [Türker Kerim Akpınar](https://github.com/turkerakpinar/) (computer engineering, B.Sc.)
+
+##  Changelogs (Progress)
+* Established a ROS 2 bridge to LG SVL simulation
 * Implemented Ground Surface Extraction Method using RANSAC Algorithm and PCL [for more info](https://youtu.be/yuZqfURLSZY) 
+
+## Backlogs (Future Goals)
 
 
 
