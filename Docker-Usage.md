@@ -16,6 +16,7 @@ ros          foxy-ros-base   6fdfad7062a1   11 days ago   737MB
 
 colcon build --cmake-args '-DCMAKE_BUILD_TYPE=Release'
 
+
 . ~/ros2-lgsvl-bridge/install/setup.bash
 
 lgsvl_bridge &
