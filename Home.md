@@ -1,6 +1,6 @@
 ## Project Goal and Objectives
  The project focused on Autonomous Driving in Robotics, implementing a full-stack self-driving car behavior for rough terrains via using Deep Reinforcement Learning (deep RL) and state-of-the-art versions of some navigation applications such as ROS2 and NAV2, on a self-made integrated card combining an Nvidia Jetson NX XAVIER and several crucial sensors like LIDAR and Depth Camera.
-![Metu Romer Autonomus Car](https://drive.google.com/file/d/1TvGa8YGzZFRWpNjAErgB7UdCDhw_rFhw/view?usp=sharing)
+![Metu Romer Autonomus Car](https://github.com/METU-KALFA/car_rl/blob/main/1645539602862.jpg)
 ## Team
 ### Supervisors
 - [Prof. Dr. Erol Sahin](https://kovan.ceng.metu.edu.tr/~erol/) (computer engineering, Professor)
